@@ -1,8 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="ch_0" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/btv-shangshad.webp" group-title="Entertainment",Shangshad Bangladesh
+#EXTINF:-1 tvg-id="ch_0" tvg-logo="https://i.postimg.cc/fbDNWwTG/1000267054-Picsart-Background-Remover-jpg-(1).png" group-title="Entertainment",Shangshad Bangladesh
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8
 #EXTINF:-1 tvg-id="ch_2" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/btv-news.webp" group-title="News",BTV News
 https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo.toyourplace.xyz/images/logos/INDIAN/UTVMOVIES.png" group-title="ASIA | INDIA",IND | STAR GOLD THRILLS
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/181317
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/fbDNWwTG/1000267054-Picsart-Background-Remover-jpg-(1).png" group-title="ASIA | INDIA",IND | STAR GOLD ROMANCE
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/200511
+#EXTINF:-1 tvg-id="stargoldhd.in" tvg-logo="https://logo.toyourplace.xyz/images/logos/INDIAN/STARGOLDHD.png" group-title="ASIA | INDIA",IND | STAR GOLD
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/181357
+#EXTINF:-1 tvg-id="" tvg-logo="https://logo.toyourplace.xyz/images/logos/Diamond/NL4KGENERAL/stargold.png" group-title="NL | REGIONAAL & BUITENLAND",4K | STAR GOLD
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/182724
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/fbDNWwTG/1000267054-Picsart-Background-Remover-jpg-(1).png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://i.postimg.cc/fbDNWwTG/1000267054-Picsart-Background-Remover-jpg-(1).png" group-title="𝐁𝐚𝐧𝐠𝐥𝐚𝐝𝐞𝐬𝐡𝐢",BTV
