@@ -5693,3 +5693,11 @@ https://hls.botflix.tv/vh010/index.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
 #EXTINF:-1  tvg-logo="https://i.postimg.cc/fbDNWwTG/1000267054-Picsart-Background-Remover-jpg-(1).png" group-title="United States",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+#EXTINF:-1  tvg-name="PK: GEO ENTERTAINMENT"  group-title="PAKISTAN - باكستان",PK: GEO ENTERTAINMENT
+http://tvtop4k.pro:80/2446179671/7408894897/652415
+#EXTINF:-1  tvg-name="PK: GEO ENTERTAINMENT 4K"  group-title="PAKISTAN - باكستان",PK: GEO ENTERTAINMENT 4K
+http://tvtop4k.pro:80/2446179671/7408894897/652414
+#EXTINF:-1  tvg-name="PK | GEO ENTERTAINMENT" tvg-logo="https://logo.toyourplace.xyz/images/logos/PAKISTAN/GEOENTERTAINMENT.png" group-title="ASIA | PAKISTAN",PK | GEO ENTERTAINMENT
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/122041
+#EXTINF:-1  tvg-name="PK | GEO ENTERTAINMENT" tvg-logo="https://logo.toyourplace.xyz/images/logos/PAKISTAN/GEOENTERTAINMENT.png" group-title="ASIA | PAKISTAN",PK | GEO ENTERTAINMENT
+http://mag.diamondtv.top:80/pG9TMenC/bFA58Gh/122041
